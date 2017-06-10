@@ -9,4 +9,6 @@
 
 ### Option to edit an update site
 
+Currently you can only Enable/Disable an update site and the idea of this feature is to make it more options to edit. With this feature the idea is to edit the location.
+
 ![](https://blog.anibalhsanchez.com/images/eem/5-update-sites.png)
